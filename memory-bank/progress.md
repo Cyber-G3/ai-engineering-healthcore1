@@ -36,3 +36,6 @@
 - Rama publicada: `feature/agent-memory-bank`. El `git push` desde terminal no pudo autenticar; la misma rama y los seis archivos se publicaron mediante la conexión autenticada de GitHub.
 - Pull Request abierta contra `main`: [#2](https://github.com/Cyber-G3/ai-engineering-healthcore/pull/2). No se ha fusionado.
 - Pendiente para el siguiente hito: obtener el archivo original de `00-general-contexts` para cotejar la procedencia exacta del briefing; definir decisiones de producto/técnicas solo cuando exista evidencia o aprobación.
+
+## Public website milestone
+Implemented static demo under uis/website. Proposed form schema because briefing lacks exact fields. Browser, Codespaces and Lighthouse evidence pending. No patient data collected or persisted.
