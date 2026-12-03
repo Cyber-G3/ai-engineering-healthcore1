@@ -1,0 +1,4 @@
+# HealthCore public website
+Academic static prototype. From repository root run `npx http-server uis/website -p 3000 -a 0.0.0.0`. In Codespaces forward port 3000 as Public. Open the forwarded URL. No backend, storage or real appointment booking. Use synthetic data only.
+The briefing does not define exact form fields, clinic IDs or contact details. Proposed fields: full_name, email, optional phone, region (briefing markets), service (briefing services), preferred_date. Region is not a clinic ID. No invented contact address or phone. Confirm schema with instructor. Files are in uis/website per monorepo instructions rather than root.
+Manual acceptance: check 375/768/1440 widths; keyboard navigation; empty submit, invalid email/phone, past date, valid demo, reset; inspect console; run Lighthouse and attach actual screenshot and public Codespaces URL to PR. Not yet executed. Tailwind CDN requires network.
